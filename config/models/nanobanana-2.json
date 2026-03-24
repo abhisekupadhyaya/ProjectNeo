@@ -1,0 +1,22 @@
+{
+  "id": "nanobanana-2",
+  "name": "Nano Banana 2",
+  "type": "image",
+  "provider": "replicate",
+  "providerModelId": "google/nano-banana-2",
+  "supportedResolutions": [
+    { "width": 1024, "height": 1024 },
+    { "width": 2048, "height": 2048 }
+  ],
+  "acceptedFormats": {
+    "input": ["image/png", "image/jpeg"],
+    "output": ["image/jpeg"]
+  },
+  "supportedDimensions": {
+    "subject_match": ["strict", "moderate", "loose"],
+    "composition": ["strict", "moderate"],
+    "style": ["strict", "loose"],
+    "action_continuity": ["strict", "moderate"],
+    "motion_quality": ["high", "medium"]
+  }
+}

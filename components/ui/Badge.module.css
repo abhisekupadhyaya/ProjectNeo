@@ -1,0 +1,45 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.draft {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}
+
+.queued {
+  background: rgba(120, 160, 255, 0.12);
+  color: #a8c0ff;
+}
+
+.running {
+  background: rgba(93, 207, 140, 0.12);
+  color: var(--ok);
+}
+
+.paused {
+  background: rgba(255, 200, 100, 0.12);
+  color: #ffd28a;
+}
+
+.stopped {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);
+}
+
+.failed {
+  background: rgba(232, 93, 93, 0.12);
+  color: #ff9a9a;
+}
+
+.completed {
+  background: rgba(93, 207, 140, 0.15);
+  color: #7ae8a8;
+}

@@ -1,0 +1,76 @@
+.form {
+  max-width: 720px;
+}
+
+.card {
+  padding: 1.35rem 1.5rem;
+}
+
+.sectionTitle {
+  font-size: 1.1rem;
+  margin: 1.25rem 0 0.75rem;
+  font-family: var(--font-display);
+}
+
+.sectionTitle:first-of-type {
+  margin-top: 0;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dimGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.85rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.field span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-deep);
+  color: var(--text);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.error {
+  color: #ff9a9a;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.actions {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: flex-end;
+}
